@@ -50,14 +50,14 @@ require('lazy').setup({
     -- Languages
     { 'rluba/jai.vim' },
     { 'google/vim-jsonnet' },
-    { 'malleusinferni/bliss.vim' }
+    { 'malleusinferni/bliss.vim' },
 
     -- Themes
     { 'cocateh/vim-gruber-darker' },
     { 'ishan9299/modus-theme-vim' },
     { 'navarasu/onedark.nvim' },
     { 'catppuccin/nvim' },
-    { 'deparr/tairiki.nvim' }
+    { 'deparr/tairiki.nvim' },
     {
         'felipefdl/warm-burnout',
         enabled = false,
