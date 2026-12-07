@@ -15,6 +15,14 @@ require('lazy').setup({
     { 'nvim-treesitter/nvim-treesitter' },
 
     { 'NMAC427/guess-indent.nvim' },
+    {
+        'FabijanZulj/blame.nvim',
+        lazy = false,
+        config = function()
+            require('blame').setup {}
+        end,
+    },
+    { 'lewis6991/gitsigns.nvim' },
 
     { 'nvim-lualine/lualine.nvim' },
 
@@ -59,6 +67,25 @@ require('lazy').setup({
             vim.cmd.colorscheme 'warm-burnout-dark'
         end,
     }
+})
+
+require('gitsigns').setup({
+    current_line_blame = false,
+    signs = {
+        add = { text = "▎" },
+        change = { text = "▎" },
+        delete = { text = "" },
+        topdelete = { text = "" },
+        changedelete = { text = "▎" },
+        untracked = { text = "▎" },
+    },
+    signs_staged = {
+        add = { text = "▎" },
+        change = { text = "▎" },
+        delete = { text = "" },
+        topdelete = { text = "" },
+        changedelete = { text = "▎" },
+    },
 })
 
 -- This order is for a reason, becuase on Windows clang tends to put itself in
